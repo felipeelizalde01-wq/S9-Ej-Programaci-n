@@ -29,9 +29,7 @@ int validarIntRango(int a, int b) {
 
 
 int menu() {
-    printf("\n=========================================\n");
     printf("          SISTEMA DE BIBLIOTECA          \n");
-    printf("=========================================\n");
     printf("1. Registrar un libro\n");
     printf("2. Mostrar todos los libros\n");
     printf("3. Buscar un libro\n");
