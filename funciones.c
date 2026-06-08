@@ -90,7 +90,6 @@ void mostrarLibros(Libro *biblioteca, int *n) {
     }
 }
 
-// Función adaptada a la lógica de tu código original
 void buscarLibro(Libro *biblioteca, int *n) {
     char tituloBuscado[100];
     int opc = 1;
